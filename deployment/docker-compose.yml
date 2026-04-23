@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  churn-prediction-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=production
+      - FLASK_APP=app.py
+    volumes:
+      - ./models:/app/models:ro
+      - ./config:/app/config:ro
+    restart: unless-stopped

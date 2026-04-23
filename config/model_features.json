@@ -1,0 +1,44 @@
+{
+  "total_features": 14,
+  "feature_list": [
+    "f_quintile",
+    "gender_encoded",
+    "Partner_encoded",
+    "Dependents_encoded",
+    "PhoneService_encoded",
+    "PaperlessBilling_encoded",
+    "rfm_score_target_encoded",
+    "is_new_customer",
+    "high_risk_contract_payment",
+    "projected_monthly_clv",
+    "has_premium_internet",
+    "charges_per_service",
+    "churn_risk_score",
+    "Churn_binary"
+  ],
+  "binary_features": [
+    "gender_encoded",
+    "Partner_encoded",
+    "Dependents_encoded",
+    "PhoneService_encoded",
+    "PaperlessBilling_encoded",
+    "is_new_customer",
+    "high_risk_contract_payment",
+    "has_premium_internet",
+    "Churn_binary"
+  ],
+  "continuous_features": [
+    "f_quintile",
+    "rfm_score_target_encoded",
+    "projected_monthly_clv",
+    "charges_per_service",
+    "churn_risk_score"
+  ],
+  "target_column": "Churn",
+  "scaler_used": "StandardScaler",
+  "preprocessing_complete": true,
+  "dataset_shape": [
+    7043,
+    15
+  ]
+}

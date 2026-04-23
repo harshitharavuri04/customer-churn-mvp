@@ -1,0 +1,51 @@
+customerID,churn_probability,churn_prediction,predicted_class,risk_level,confidence_score,prediction_date,model_version,feature_count,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,InternetService,Contract,PaymentMethod,MonthlyCharges,TotalCharges
+BATCH-0001,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.715478,xgboost_best,14,Male,0,No,No,39,Yes,DSL,Month-to-month,Mailed check,51.01,1989.39
+BATCH-0002,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.717477,xgboost_best,14,Female,0,No,Yes,67,Yes,DSL,One year,Credit card (automatic),108.45,7266.15
+BATCH-0003,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.719470,xgboost_best,14,Male,0,No,Yes,23,Yes,DSL,Month-to-month,Bank transfer (automatic),45.18,1039.14
+BATCH-0004,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.721993,xgboost_best,14,Male,0,No,No,47,No,DSL,Month-to-month,Bank transfer (automatic),27.51,1292.97
+BATCH-0005,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.723324,xgboost_best,14,Male,0,No,No,32,Yes,DSL,Month-to-month,Electronic check,89.04,2849.28
+BATCH-0006,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.726790,xgboost_best,14,Female,0,Yes,No,9,Yes,Fiber optic,Month-to-month,Bank transfer (automatic),40.5,364.5
+BATCH-0007,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.728026,xgboost_best,14,Female,0,No,Yes,39,Yes,No,Month-to-month,Credit card (automatic),40.89,1594.71
+BATCH-0008,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.731204,xgboost_best,14,Male,1,No,No,45,Yes,No,Two year,Credit card (automatic),98.83,4447.35
+BATCH-0009,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.731726,xgboost_best,14,Male,0,Yes,Yes,70,Yes,Fiber optic,One year,Bank transfer (automatic),61.93,4335.1
+BATCH-0010,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.733940,xgboost_best,14,Female,0,Yes,Yes,17,Yes,Fiber optic,One year,Credit card (automatic),43.51,739.67
+BATCH-0011,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.737987,xgboost_best,14,Male,1,No,Yes,59,Yes,Fiber optic,Month-to-month,Electronic check,74.02,4367.18
+BATCH-0012,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.740014,xgboost_best,14,Female,0,Yes,Yes,63,Yes,Fiber optic,Month-to-month,Electronic check,32.53,2049.39
+BATCH-0013,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.741543,xgboost_best,14,Male,1,No,Yes,33,Yes,DSL,Month-to-month,Bank transfer (automatic),90.75,2994.75
+BATCH-0014,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.743740,xgboost_best,14,Male,1,Yes,No,28,Yes,No,Month-to-month,Credit card (automatic),50.15,1404.2
+BATCH-0015,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.745765,xgboost_best,14,Male,1,No,Yes,60,Yes,Fiber optic,Month-to-month,Bank transfer (automatic),112.32,6739.2
+BATCH-0016,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.747790,xgboost_best,14,Female,1,No,No,52,No,Fiber optic,Month-to-month,Bank transfer (automatic),22.3,1159.6
+BATCH-0017,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.749806,xgboost_best,14,Male,1,Yes,No,42,Yes,DSL,Two year,Credit card (automatic),98.02,4116.84
+BATCH-0018,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.752237,xgboost_best,14,Female,0,No,Yes,56,Yes,Fiber optic,Month-to-month,Bank transfer (automatic),93.03,5209.68
+BATCH-0019,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.756277,xgboost_best,14,Female,1,Yes,Yes,4,Yes,DSL,Two year,Credit card (automatic),110.22,440.88
+BATCH-0020,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.758491,xgboost_best,14,Female,0,Yes,No,69,Yes,No,One year,Mailed check,41.31,2850.39
+BATCH-0021,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.760505,xgboost_best,14,Female,0,Yes,No,6,Yes,No,One year,Credit card (automatic),54.38,326.28
+BATCH-0022,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.762615,xgboost_best,14,Male,1,Yes,Yes,59,Yes,Fiber optic,One year,Mailed check,62.37,3679.83
+BATCH-0023,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.765662,xgboost_best,14,Female,0,Yes,No,31,Yes,Fiber optic,Month-to-month,Bank transfer (automatic),30.58,947.98
+BATCH-0024,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.767599,xgboost_best,14,Male,0,Yes,Yes,65,Yes,Fiber optic,One year,Electronic check,42.22,2744.3
+BATCH-0025,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.770249,xgboost_best,14,Male,0,No,Yes,59,Yes,DSL,Two year,Mailed check,50.29,2967.11
+BATCH-0026,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.773270,xgboost_best,14,Male,1,Yes,No,35,Yes,Fiber optic,Month-to-month,Credit card (automatic),59.2,2072.0
+BATCH-0027,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.774691,xgboost_best,14,Male,1,Yes,No,37,Yes,DSL,Two year,Mailed check,84.37,3121.69
+BATCH-0028,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.776686,xgboost_best,14,Male,0,Yes,No,28,Yes,Fiber optic,Two year,Mailed check,107.58,3012.24
+BATCH-0029,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.778684,xgboost_best,14,Female,0,Yes,Yes,47,Yes,DSL,One year,Credit card (automatic),63.95,3005.65
+BATCH-0030,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.779706,xgboost_best,14,Female,0,No,Yes,42,Yes,No,Two year,Bank transfer (automatic),92.86,3900.12
+BATCH-0031,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.781727,xgboost_best,14,Male,0,Yes,Yes,49,Yes,DSL,Month-to-month,Electronic check,21.1,1033.9
+BATCH-0032,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.783270,xgboost_best,14,Male,0,Yes,No,47,Yes,Fiber optic,One year,Mailed check,54.09,2542.23
+BATCH-0033,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.784284,xgboost_best,14,Female,0,Yes,Yes,50,Yes,Fiber optic,Two year,Electronic check,67.02,3351.0
+BATCH-0034,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.786356,xgboost_best,14,Male,0,Yes,Yes,6,Yes,DSL,Two year,Credit card (automatic),40.67,244.02
+BATCH-0035,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.787549,xgboost_best,14,Male,0,Yes,No,67,Yes,No,Two year,Mailed check,108.78,7288.26
+BATCH-0036,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.788664,xgboost_best,14,Female,0,Yes,Yes,63,Yes,No,Month-to-month,Bank transfer (automatic),97.7,6155.1
+BATCH-0037,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.790562,xgboost_best,14,Female,0,Yes,Yes,68,Yes,DSL,Two year,Credit card (automatic),45.54,3096.72
+BATCH-0038,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.792586,xgboost_best,14,Male,1,No,Yes,37,Yes,Fiber optic,Month-to-month,Electronic check,90.65,3354.05
+BATCH-0039,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.796492,xgboost_best,14,Male,0,No,No,33,Yes,Fiber optic,Two year,Bank transfer (automatic),29.38,969.54
+BATCH-0040,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.797723,xgboost_best,14,Female,0,No,No,64,Yes,DSL,Two year,Electronic check,21.56,1379.84
+BATCH-0041,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.798794,xgboost_best,14,Female,0,Yes,No,33,Yes,Fiber optic,One year,Electronic check,81.61,2693.13
+BATCH-0042,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.800709,xgboost_best,14,Male,0,Yes,No,65,Yes,No,One year,Mailed check,80.1,5206.5
+BATCH-0043,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.803994,xgboost_best,14,Male,0,No,Yes,53,Yes,Fiber optic,One year,Credit card (automatic),67.93,3600.29
+BATCH-0044,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.806308,xgboost_best,14,Female,1,Yes,No,32,Yes,Fiber optic,Month-to-month,Mailed check,103.85,3323.2
+BATCH-0045,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.807305,xgboost_best,14,Female,0,Yes,No,26,Yes,DSL,Two year,Credit card (automatic),65.25,1696.5
+BATCH-0046,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.809305,xgboost_best,14,Male,0,No,No,1,Yes,DSL,Two year,Credit card (automatic),47.21,47.21
+BATCH-0047,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.810305,xgboost_best,14,Female,0,Yes,No,40,Yes,Fiber optic,Month-to-month,Electronic check,79.04,3161.6
+BATCH-0048,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.812300,xgboost_best,14,Female,0,No,No,54,Yes,No,Month-to-month,Electronic check,60.17,3249.18
+BATCH-0049,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.812300,xgboost_best,14,Female,1,No,Yes,11,Yes,DSL,Month-to-month,Bank transfer (automatic),78.86,867.46
+BATCH-0050,0.4502406418323517,0,Will Stay,Medium Risk,0.5497593581676483,2025-10-10T20:11:28.812300,xgboost_best,14,Male,0,Yes,No,63,Yes,No,Two year,Credit card (automatic),28.14,1772.82

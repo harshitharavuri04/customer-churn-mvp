@@ -1,0 +1,18 @@
+{
+  "report_date": "2025-10-10",
+  "summary": {
+    "total_predictions_24h": 52,
+    "total_predictions_all_time": 52,
+    "average_churn_probability": "45.02%",
+    "high_risk_customers_24h": 0,
+    "alerts_triggered": 0
+  },
+  "risk_distribution_24h": {
+    "Medium Risk": 52
+  },
+  "alerts": [],
+  "model_info": {
+    "model_version": "xgboost_best",
+    "last_prediction": "Never"
+  }
+}
